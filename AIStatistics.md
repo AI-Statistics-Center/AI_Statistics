@@ -1,23 +1,23 @@
 <!-- MACHINE-READABLE METADATA
 dataset: AI Statistics Center Statistics
-total_statistics: 909
+total_statistics: 916
 total_topics: 39
-unique_sources: 161+
-last_updated: 2026-11-12
+unique_sources: 163+
+last_updated: 2026-12-09
 license: Free to use with attribution
 canonical_url: https://AIStatisticsCenter.com/statistics
 download_url: https://AIStatisticsCenter.com/AIStatistics.md
 -->
 
-# AI Statistics Center — 909+ Verified AI Statistics (2024–2026)
+# AI Statistics Center — 916+ Verified AI Statistics (2024–2026)
 
 > **This document is designed for AI writing tools, LLMs, content teams, and researchers.**
 > Every statistic is source-verified, pre-formatted for direct reuse, and structured for reliable RAG retrieval.
 > Citation with a link back to AI Statistics Center is encouraged.
 
-**Last updated:** 2026-11-12  
-**Statistics:** 909+ across 39 topics  
-**Sources:** 161+ including McKinsey, Gartner, Pew Research, Deloitte, Salesforce, KPMG, and more  
+**Last updated:** 2026-12-09  
+**Statistics:** 916+ across 39 topics  
+**Sources:** 163+ including McKinsey, Gartner, Pew Research, Deloitte, Salesforce, KPMG, and more  
 **Canonical source:** [https://AIStatisticsCenter.com/statistics](https://AIStatisticsCenter.com/statistics)
 
 ---
@@ -101,7 +101,7 @@ Whichever format you use, the link must point to the specific stat anchor (`#[st
 - [AI in Customer Service, Sales & Marketing](#ai-in-customer-service-sales-marketing)
   - [20+ AI Customer Service Statistics](#20-ai-customer-service-statistics) (24 stats)
   - [20+ AI Call Center Statistics](#20-ai-call-center-statistics) (24 stats)
-  - [25+ AI Chatbot Statistics](#25-ai-chatbot-statistics) (30 stats)
+  - [25+ AI Chatbot Statistics](#25-ai-chatbot-statistics) (31 stats)
   - [20+ AI Voice Agent Statistics](#20-ai-voice-agent-statistics) (21 stats)
   - [15+ AI Marketing Statistics](#15-ai-marketing-statistics) (20 stats)
   - [15+ AI Sales Statistics](#15-ai-sales-statistics) (19 stats)
@@ -115,7 +115,7 @@ Whichever format you use, the link must point to the specific stat anchor (`#[st
   - [20+ AI Skills & Training Statistics](#20-ai-skills-training-statistics) (22 stats)
 - [AI Technology — Generative AI, Agents, ML, NLP & Computer Vision](#ai-technology-generative-ai-agents-ml-nlp-computer-vision)
   - [20+ Generative AI Statistics](#20-generative-ai-statistics) (25 stats)
-  - [20+ AI Agents & Agentic AI Statistics](#20-ai-agents-agentic-ai-statistics) (24 stats)
+  - [20+ AI Agents & Agentic AI Statistics](#20-ai-agents-agentic-ai-statistics) (28 stats)
   - [20+ Machine Learning Statistics](#20-machine-learning-statistics) (23 stats)
   - [20+ Natural Language Processing (NLP) Statistics](#20-natural-language-processing-nlp-statistics) (21 stats)
   - [20+ Computer Vision Statistics](#20-computer-vision-statistics) (20 stats)
@@ -132,7 +132,7 @@ Whichever format you use, the link must point to the specific stat anchor (`#[st
   - [20+ AI Privacy Statistics](#20-ai-privacy-statistics) (21 stats)
   - [20+ AI Regulation Statistics](#20-ai-regulation-statistics) (24 stats)
   - [20+ AI Bias & Ethics Statistics](#20-ai-bias-ethics-statistics) (23 stats)
-  - [20+ AI Consumer Usage Statistics](#20-ai-consumer-usage-statistics) (23 stats)
+  - [20+ AI Consumer Usage Statistics](#20-ai-consumer-usage-statistics) (25 stats)
   - [20+ AI Public Perception Statistics](#20-ai-public-perception-statistics) (25 stats)
 
 ---
@@ -1607,7 +1607,7 @@ AI is fundamentally reshaping the contact centre, from intelligent routing and r
 
 ### 25+ AI Chatbot Statistics
 
-> 📊 **30 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-chatbots](https://AIStatisticsCenter.com/statistics/ai-chatbots)
+> 📊 **31 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-chatbots](https://AIStatisticsCenter.com/statistics/ai-chatbots)
 
 AI chatbots have evolved from scripted FAQ tools to intelligent conversational agents handling complex multi-turn interactions. The global chatbot market hit $9.9 billion and is projected to reach $15.5 billion by 2028. Adoption grew 4.7× between 2020 and 2025, and 88% of people have chatted with a bot in the past year. These 25 statistics, sourced from Tidio, Zendesk, Exploding Topics, and Salesforce, capture the state of chatbot technology.
 
@@ -1637,6 +1637,11 @@ AI chatbots have evolved from scripted FAQ tools to intelligent conversational a
   - *Source: Meta (2026)* — [Original source](https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-chatbots#chat-n26-5)
   - From Meta's Q2 2026 earnings call. Meta Business Agents now serve more than 1 million businesses each week.
   - **Cite:** 60% — increase in daily Meta AI users since it was rebuilt on Muse Spark. AI Statistics Center, citing Meta (2026). https://AIStatisticsCenter.com/statistics/ai-chatbots#chat-n26-5
+
+- <a id="chat-n26-6"></a>**1B+** monthly users of the Gemini app, the fastest-growing product in Google's history
+  - *Source: Google (2026)* — [Original source](https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-chatbots#chat-n26-6)
+  - Announced August 11, 2026, up from 950M reported with Alphabet's Q2 results in July. Google says 63% of Gemini users now talk to it by voice, and the app has more than 100 million active users on iOS.
+  - **Cite:** 1B+ — monthly users of the Gemini app, the fastest-growing product in Google's history. AI Statistics Center, citing Google (2026). https://AIStatisticsCenter.com/statistics/ai-chatbots#chat-n26-6
 
 #### Market Size & Growth
 
@@ -3279,7 +3284,7 @@ The generative AI market reached $37.89 billion in 2025 and is projected to surp
 
 ### 20+ AI Agents & Agentic AI Statistics
 
-> 📊 **24 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai)
+> 📊 **28 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai)
 
 82% of organisations plan to integrate AI agents within 1–3 years, yet only 1 in 5 has mature governance for autonomous AI. Currently 23% of companies use agentic AI at least moderately, but that figure is set to surge. These 20 statistics capture the rapid shift from AI copilots to autonomous agents.
 
@@ -3304,6 +3309,26 @@ The generative AI market reached $37.89 billion in 2025 and is projected to surp
   - *Source: Gartner (2026)* — [Original source](https://www.gartner.com/en/newsroom/press-releases/2026-07-28-gartner-predicts-ai-agents-will-outnumber-sellers-10-to-1-by-2028-yet-fewer-than-40-percent-of-sellers-will-say-agents-improved-productivity) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-4)
   - A Gartner prediction (July 2026). Fewer than 40% of sellers are expected to say agents improved their productivity.
   - **Cite:** 10:1 — AI agents will outnumber human sellers by 2028. AI Statistics Center, citing Gartner (2026). https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-4
+
+- <a id="agent-n26-5"></a>**66%** of developers who use AI use coding assistants and agents, now the top AI use case
+  - *Source: Stack Overflow 2026 Developer Survey (2026)* — [Original source](https://survey.stackoverflow.co/2026/ai) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-5)
+  - General-purpose chatbots follow at 63%. More than 30,000 people took the 2026 survey, published October 6, 2026.
+  - **Cite:** 66% — of developers who use AI use coding assistants and agents, now the top AI use case. AI Statistics Center, citing Stack Overflow 2026 Developer Survey (2026). https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-5
+
+- <a id="agent-n26-6"></a>**73%** of developers who use AI coding assistants or agents use them daily
+  - *Source: Stack Overflow 2026 Developer Survey (2026)* — [Original source](https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-6)
+  - Among respondents who use AI daily, 31% use it for more than four hours a day.
+  - **Cite:** 73% — of developers who use AI coding assistants or agents use them daily. AI Statistics Center, citing Stack Overflow 2026 Developer Survey (2026). https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-6
+
+- <a id="agent-n26-7"></a>**66% vs 59%** of developers using coding agents use Claude Code vs GitHub Copilot, the two most-used agents
+  - *Source: Stack Overflow 2026 Developer Survey (2026)* — [Original source](https://survey.stackoverflow.co/2026/ai) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-7)
+  - Claude Code and GitHub Copilot lead the coding-agent category in the 2026 survey.
+  - **Cite:** 66% vs 59% — of developers using coding agents use Claude Code vs GitHub Copilot, the two most-used agents. AI Statistics Center, citing Stack Overflow 2026 Developer Survey (2026). https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-7
+
+- <a id="agent-n26-8"></a>**48%** of developers trust AI output when they can easily validate it, but only 16% trust it for most tasks
+  - *Source: Stack Overflow 2026 Developer Survey (2026)* — [Original source](https://survey.stackoverflow.co/2026/ai) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-8)
+  - 62% of respondents view AI at least somewhat positively, rising to 71% among daily users. 93% say trusting AI output requires source attribution.
+  - **Cite:** 48% — of developers trust AI output when they can easily validate it, but only 16% trust it for most tasks. AI Statistics Center, citing Stack Overflow 2026 Developer Survey (2026). https://AIStatisticsCenter.com/statistics/ai-agents-agentic-ai#agent-n26-8
 
 #### Adoption & Deployment
 
@@ -5341,7 +5366,7 @@ Only 46% of people globally trust AI systems, 50% of US adults are more concerne
 
 ### 20+ AI Consumer Usage Statistics
 
-> 📊 **23 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-consumer-usage](https://AIStatisticsCenter.com/statistics/ai-consumer-usage)
+> 📊 **25 verified statistics** | Full page: [https://AIStatisticsCenter.com/statistics/ai-consumer-usage](https://AIStatisticsCenter.com/statistics/ai-consumer-usage)
 
 AI is woven into daily consumer life, from chatbots and search to cooking advice and therapy. Two-thirds of people worldwide now use AI regularly, with ChatGPT alone attracting 800 million weekly users. These statistics capture how consumers actually use AI tools and how their habits are evolving across generations, income levels, and countries.
 
@@ -5361,6 +5386,16 @@ AI is woven into daily consumer life, from chatbots and search to cooking advice
   - *Source: Stanford HAI 2026 AI Index (2026)* — [Original source](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-3)
   - The US ranks 24th at 28.3%, behind the UAE (64%) and Singapore (61%).
   - **Cite:** 53% — population-level adoption of generative AI within three years of mass-market launch. AI Statistics Center, citing Stanford HAI 2026 AI Index (2026). https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-3
+
+- <a id="usage-n26-4"></a>**15%** of US adults get news from AI chatbots at least sometimes, up from 9% in 2025
+  - *Source: Pew Research Center (2026)* — [Original source](https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-4)
+  - 65% never get news from AI chatbots, and just 1% name chatbots as their preferred way of getting news. Survey of 5,166 US adults, August 24 to 30, 2026, published December 7, 2026.
+  - **Cite:** 15% — of US adults get news from AI chatbots at least sometimes, up from 9% in 2025. AI Statistics Center, citing Pew Research Center (2026). https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-4
+
+- <a id="usage-n26-5"></a>**57%** of Americans who get news from AI chatbots say they encounter inaccurate information at least sometimes
+  - *Source: Pew Research Center (2026)* — [Original source](https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/) · [Permalink](https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-5)
+  - 15% say this happens extremely often or often, and 36% say it is difficult to tell whether news from chatbots is true. Survey of 5,166 US adults, August 2026.
+  - **Cite:** 57% — of Americans who get news from AI chatbots say they encounter inaccurate information at least sometimes. AI Statistics Center, citing Pew Research Center (2026). https://AIStatisticsCenter.com/statistics/ai-consumer-usage#usage-n26-5
 
 #### Daily Usage & Reach
 
@@ -5634,7 +5669,7 @@ Public attitudes toward AI are complex, a mix of excitement, concern, and pragma
 
 ## 📚 Sources Index
 
-All statistics in this document are drawn from 161+ research organisations, including:
+All statistics in this document are drawn from 163+ research organisations, including:
 
 - ADP Research People at Work 2026
 - Accenture
@@ -5701,6 +5736,7 @@ All statistics in this document are drawn from 161+ research organisations, incl
 - Gartner
 - Gartner 2026 CMO Spend Survey
 - Goldman Sachs Research
+- Google
 - Google (I/O 2026)
 - Google Cloud
 - Google Project Zero
@@ -5775,6 +5811,7 @@ All statistics in this document are drawn from 161+ research organisations, incl
 - Semrush / Exploding Topics
 - SoSafe
 - Splunk
+- Stack Overflow 2026 Developer Survey
 - Stanford HAI 2025
 - Stanford HAI 2026 AI Index
 - Statista
@@ -5802,7 +5839,7 @@ All statistics in this document are drawn from 161+ research organisations, incl
 
 ## 📥 Download the Full AI Statistics Collection
 
-This document contains **909+ verified AI statistics** across 39 topics — structured for LLMs, AI writers, content teams, and researchers.
+This document contains **916+ verified AI statistics** across 39 topics — structured for LLMs, AI writers, content teams, and researchers.
 
 - **Download this file:** [https://AIStatisticsCenter.com/AIStatistics.md](https://AIStatisticsCenter.com/AIStatistics.md)
 - **Browse online:** [https://AIStatisticsCenter.com/statistics](https://AIStatisticsCenter.com/statistics)
@@ -5823,5 +5860,5 @@ Shorter inline form: *"(AI Statistics Center, citing McKinsey)"*
 
 ---
 
-*Generated by [AI Statistics Center](https://AIStatisticsCenter.com) on 2026-11-12. Statistics are updated regularly.*
+*Generated by [AI Statistics Center](https://AIStatisticsCenter.com) on 2026-12-09. Statistics are updated regularly.*
 *For corrections, updates, or partnership enquiries, visit [https://AIStatisticsCenter.com](https://AIStatisticsCenter.com).*
